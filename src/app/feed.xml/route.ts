@@ -1,4 +1,4 @@
-const updatedAt = "Sun, 11 Oct 2026 14:30:00 GMT";
+const itemPublishedAt = "Sun, 11 Oct 2026 14:30:00 GMT";
 const feedUrl = "https://puripuri.dev/feed.xml";
 
 export const dynamic = "force-static";
@@ -25,13 +25,13 @@ export function GET() {
     <link>https://puripuri.dev/</link>
     <description>${escapeXml(description)}</description>
     <language>ja</language>
-    <lastBuildDate>${updatedAt}</lastBuildDate>
+    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
     <atom:link href="${feedUrl}" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom" />
     <item>
       <title>${escapeXml(itemTitle)}</title>
       <link>https://puripuri.dev/</link>
       <guid isPermaLink="false">portfolio-feed-2026-10-11</guid>
-      <pubDate>${updatedAt}</pubDate>
+      <pubDate>${itemPublishedAt}</pubDate>
       <description>${escapeXml(itemDescription)}</description>
     </item>
   </channel>

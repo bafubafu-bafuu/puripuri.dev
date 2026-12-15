@@ -13,7 +13,7 @@ const sections = [
 type SectionId = (typeof sections)[number]["id"];
 
 export default function SiteNavigation() {
-  const [activeSection, setActiveSection] = useState<SectionId>("about");
+  const [activeSection, setActiveSection] = useState<SectionId | null>(null);
 
   useEffect(() => {
     let animationFrame: number | null = null;
@@ -21,23 +21,15 @@ export default function SiteNavigation() {
     const updateActiveSection = () => {
       animationFrame = null;
       const headerBottom = document.querySelector(".site-header")?.getBoundingClientRect().bottom ?? 64;
-      const firstSection = document.querySelector<HTMLElement>(".section");
-      const scrollMarginTop = firstSection
-        ? Number.parseFloat(window.getComputedStyle(firstSection).scrollMarginTop)
-        : 0;
-      const activationLine = Math.max(
-        headerBottom + 32,
-        scrollMarginTop + 24,
-        headerBottom + (window.innerHeight - headerBottom) * 0.3,
-      );
-      let currentSection: SectionId = "about";
+      const viewLine = headerBottom + (window.innerHeight - headerBottom) / 2;
+      let currentSection: SectionId = sections[0].id;
 
       if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
         currentSection = "contact";
       } else {
         for (const section of sections) {
           const element = document.getElementById(section.id);
-          if (element && element.getBoundingClientRect().top <= activationLine) {
+          if (element && element.getBoundingClientRect().top <= viewLine) {
             currentSection = section.id;
           }
         }

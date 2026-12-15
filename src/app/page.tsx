@@ -11,15 +11,15 @@ export default function Home() {
   return (
     <>
       <SiteHeader />
+      <SectionRevealObserver />
       <main className="portfolio">
-        <SectionRevealObserver />
         <AboutSection />
         <ProjectsSection />
         <SkillsSection />
         <HobbiesSection />
         <ContactSection />
-        <SiteFooter />
       </main>
+      <SiteFooter />
     </>
   );
 }
