@@ -17,11 +17,15 @@ export default function SiteNavigation() {
 
   useEffect(() => {
     let animationFrame: number | null = null;
+    const firstSection = document.getElementById(sections[0].id);
+    // Match the offset hash links scroll to (CSS scroll-margin-top), so the
+    // clicked section becomes active as soon as it reaches the top.
+    const activationLine = firstSection
+      ? Number.parseFloat(window.getComputedStyle(firstSection).scrollMarginTop) || 0
+      : 0;
 
     const updateActiveSection = () => {
       animationFrame = null;
-      const headerBottom = document.querySelector(".site-header")?.getBoundingClientRect().bottom ?? 64;
-      const viewLine = headerBottom + (window.innerHeight - headerBottom) / 2;
       let currentSection: SectionId = sections[0].id;
 
       if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
@@ -29,7 +33,8 @@ export default function SiteNavigation() {
       } else {
         for (const section of sections) {
           const element = document.getElementById(section.id);
-          if (element && element.getBoundingClientRect().top <= viewLine) {
+          // Allow 1px for subpixel rounding after an anchor scroll.
+          if (element && element.getBoundingClientRect().top <= activationLine + 1) {
             currentSection = section.id;
           }
         }

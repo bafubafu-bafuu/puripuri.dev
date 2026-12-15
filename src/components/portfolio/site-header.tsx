@@ -1,4 +1,4 @@
-import SiteNavigation from "./site-navigation";
+import SiteNavigation from "@/components/portfolio/site-navigation";
 
 export default function SiteHeader() {
   return (

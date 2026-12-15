@@ -12,14 +12,16 @@ export default function Home() {
     <>
       <SiteHeader />
       <SectionRevealObserver />
-      <main className="portfolio">
-        <AboutSection />
-        <ProjectsSection />
-        <SkillsSection />
-        <HobbiesSection />
-        <ContactSection />
-      </main>
-      <SiteFooter />
+      <div className="portfolio">
+        <main>
+          <AboutSection />
+          <ProjectsSection />
+          <SkillsSection />
+          <HobbiesSection />
+          <ContactSection />
+        </main>
+        <SiteFooter />
+      </div>
     </>
   );
 }
