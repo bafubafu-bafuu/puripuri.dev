@@ -17,8 +17,6 @@ export const metadata: Metadata = {
   title: "ぷりぷりのウェブサイト",
   description: "ぷりぷりのウェブサイト。DONUTSで「ミクチャ」のWeb・サーバー開発をしています。",
   openGraph: {
-    title: "ぷりぷりのウェブサイト",
-    description: "ぷりぷりのウェブサイト。DONUTSで「ミクチャ」のWeb・サーバー開発をしています。",
     url: "https://puripuri.dev",
     siteName: "ぷりぷり",
     locale: "ja_JP",
@@ -26,8 +24,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "ぷりぷりのウェブサイト",
-    description: "ぷりぷりのウェブサイト。DONUTSで「ミクチャ」のWeb・サーバー開発をしています。",
     creator: "@bafubafu_bafuu",
   },
   alternates: {

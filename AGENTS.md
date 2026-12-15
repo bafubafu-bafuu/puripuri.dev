@@ -1,3 +1,9 @@
+# このリポジトリでの作業ルール
+
+- `git add` / `git commit` / `git push` はユーザーが行う。エージェントは実行しない。
+- コードの変更は小さな単位に分け、変更のたびにユーザーが確認できるようにする。
+- push すると Cloudflare Pages が自動で再ビルド・本番反映される。
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

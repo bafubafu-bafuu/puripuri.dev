@@ -9,6 +9,7 @@
 - Next.js 16（App Router / 静的エクスポート）
 - React 19 / TypeScript
 - CSS（`src/app/globals.css` に手書き）
+- Node 26（`.nvmrc` でバージョン固定）
 
 ## 開発
 
@@ -30,3 +31,7 @@ npm run build
 ```bash
 npm run lint
 ```
+
+## デプロイ
+
+`main` ブランチに push すると Cloudflare Pages が自動でビルド・デプロイします（`.nvmrc` の Node バージョンを使用）。
