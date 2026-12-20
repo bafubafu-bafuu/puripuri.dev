@@ -5,13 +5,7 @@ export default function AboutSection() {
         About
       </h1>
       <div className="section-content about-copy">
-        <p>
-          DONUTSで「
-          <a href="https://mixch.tv/" target="_blank" rel="noopener noreferrer">
-            ミクチャ
-          </a>
-          」のWeb・サーバー開発をしています。
-        </p>
+        <p>ライブ配信アプリのWeb・サーバーエンジニアをしています。</p>
         <p>
           フロントエンドはTypeScriptとNext.js・React、バックエンドはGo・MySQLを使っています。インフラにはAWSを利用しています。
         </p>

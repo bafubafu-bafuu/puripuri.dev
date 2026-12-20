@@ -15,7 +15,7 @@ const notoSansJp = Noto_Sans_JP({
 export const metadata: Metadata = {
   metadataBase: new URL("https://puripuri.dev"),
   title: "ぷりぷりのウェブサイト",
-  description: "ぷりぷりのウェブサイト。DONUTSで「ミクチャ」のWeb・サーバー開発をしています。",
+  description: "ぷりぷりのウェブサイト。ライブ配信アプリのWeb・サーバーエンジニアをしています。",
   openGraph: {
     url: "https://puripuri.dev",
     siteName: "ぷりぷり",

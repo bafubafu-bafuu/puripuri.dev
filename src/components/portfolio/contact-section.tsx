@@ -21,10 +21,13 @@ function GitHubIcon() {
   );
 }
 
-function XIcon() {
+function ZennIcon() {
   return (
     <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M18.9 2H22l-6.78 7.75L23.2 22h-6.25l-4.9-7.45L5.53 22H2.4l7.25-8.29L1.8 2h6.4l4.43 6.96L18.9 2Zm-1.1 17.86h1.73L7.27 4.03H5.4L17.8 19.86Z" />
+      <path
+        transform="translate(2.64 2.64) scale(0.78)"
+        d="M.264 23.771h4.984c.264 0 .498-.147.645-.352L19.614.874c.176-.293-.029-.645-.381-.645h-4.72c-.235 0-.44.117-.557.323L.03 23.361c-.088.176.029.41.234.41zM17.445 23.419l6.479-10.408c.205-.323-.029-.733-.41-.733h-4.691c-.176 0-.352.088-.44.235l-6.655 10.643c-.176.264.029.616.352.616h4.779c.234-.001.468-.118.586-.353z"
+      />
     </svg>
   );
 }
@@ -44,9 +47,9 @@ const socialLinks = [
     Icon: GitHubIcon,
   },
   {
-    href: "https://x.com/bafubafu_bafuu",
-    label: "X",
-    Icon: XIcon,
+    href: "https://zenn.dev/bafubafu_bafuu",
+    label: "Zenn",
+    Icon: ZennIcon,
   },
   {
     href: "https://www.youtube.com/@bafubafu_bafuu",
